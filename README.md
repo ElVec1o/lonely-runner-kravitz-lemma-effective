@@ -22,7 +22,7 @@ Numbers are those of the PDF of this version. "Lean" means: the declarations nam
 | Corollary 2.8 | Kravitz's Theorem 5.1: `ML(1,...,n-1,ns) = s/(ns+1)`, `n >= 3` | Lean (`Gap.kravitz_5_1`) |
 | Theorem 1.2 | all-residue insertion: `ML(B u {w}) <= max_p H_p(w)` for every `w`; equality for `w >= 2M(M-1)` when `ML(B) < 1/2` | Lean in the form with a number `c` (`Gap.ML_snoc_le_Hform`, `ins_E`); the identification of `c` with the maximum over all peaks is by hand |
 | Theorem 1.3 | exact loneliness of `[N]\{r}` with a multiple `w >= 2N^2` of `D_0` added; the extremal times and slopes | Lean for the one-entry engine (`OneRL2Val`); orientation of the slopes by hand |
-| Proposition 4.3 | bounds for every `w >= 4N` | hand (reviewed by a second pass of an AI system); computed checks (`14 <= N <= 120`, `N = 14..40`); not Lean |
+| Proposition 4.3 | bounds for every `w >= 4N` | mixed: Lean for (i), the direction "each local-maximum value above `1/(N+1)` is `2/D'`" and the bound on `L2`; for (ii), the threshold `w >= 2N^2`; and for (iii), `w >= 4N`. By hand (reviewed by a second pass of an AI system), computed, not Lean: the converse in (i) (`14 <= N <= 120`) and the sharper threshold `w_G <= 3N` in (iii) (`N = 14..40`) |
 | Conjecture 3.3 | equality in Theorem 1.2 already for `w >= (max B)^2` | CONJECTURE (evidence: 3,392,809 pairs over 1,604 bases, no failure; computed) |
 
 Companions: A2 is readable alone; A1 cites it for two hand proofs, and A2 uses A1 only in Remark 2.9. A footnote of Section 1.2 and Appendix A state, hedged, that the pairing of residue terms in the arXiv v1 print of Kravitz's Lemma 10.1 appears to be swapped relative to its own definitions; this has not been checked with the published version or with the author of that lemma.
